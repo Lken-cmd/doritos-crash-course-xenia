@@ -95,3 +95,14 @@ hash = "968B6852423DC22D"
     [[patch.be32]]
         address = 0x829DDAE0
         value = 0x480F1278
+
+[[patch]]
+    name = "Installed DLC counts as purchased"
+    desc = "City Lights is unlocked whenever it is installed. The game otherwise needs a license mask of exactly 1, which not every Xenia Canary version reports; without it Las Vegas and London are a demo that asks for Xbox LIVE."
+    author = "crash course mod"
+    is_enabled = true
+
+    # After the DLC opened: 8298A0C4 beq cr6, 8298A0E0 (license == 1: purchased, else demo) -> b 8298A0E0
+    [[patch.be32]]
+        address = 0x8298A0C4
+        value = 0x4800001C

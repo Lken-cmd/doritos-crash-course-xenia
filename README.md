@@ -81,7 +81,7 @@ Running the setup again keeps these settings.
 - Everyone is the games' stand-in character, not your own Xbox avatar.
 - Nothing online works in Crash Course 2: online play, leaderboards, Time
   Trials, Avatar FameStar and the Avatar Store. Some Shop tabs are empty because their items came from the servers.
-- Tested with Xenia Canary `02d2cb5` and `4f04bc7` on Direct3D 12.
+- Tested with Xenia Canary `02d2cb5`, `4f04bc7` and `7dc8aa4` on Direct3D 12.
 
 ## How it was made
 
